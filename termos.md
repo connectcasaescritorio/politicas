@@ -79,4 +79,4 @@ questões decorrentes destes termos.
 
 ## Contato
 
-**[SEU E-MAIL]**
+connectcasaescritorio@gmail.com
