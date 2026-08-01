@@ -8,7 +8,7 @@ quais são os seus direitos.
 ## Quem somos
 
 Connect Casa, integradora de automação residencial em São Carlos, São Paulo.
-Contato: **[SEU E-MAIL]**
+Contato: connectcasaescritorio@gmail.com
 
 ## Como o sistema funciona
 
@@ -75,7 +75,7 @@ Pela Lei Geral de Proteção de Dados, você pode a qualquer momento pedir:
 - exclusão dos dados
 - informação sobre com quem foram compartilhados
 
-Basta escrever para **[SEU E-MAIL]**. Respondemos em até 15 dias.
+Basta escrever para connectcasaescritorio@gmail.com. Respondemos em até 15 dias.
 
 ## Segurança
 
@@ -95,4 +95,4 @@ topo.
 
 ## Dúvidas
 
-**[SEU E-MAIL]**
+connectcasaescritorio@gmail.com
